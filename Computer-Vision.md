@@ -1,0 +1,1 @@
+Camera watches things then uses math to calculate relative pose.
